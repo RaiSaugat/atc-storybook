@@ -1,0 +1,57 @@
+.modal-dialog .modal-content {
+	border-radius: 20px;
+}
+
+.modal-title {
+	line-height: 140%;
+}
+.modal-title .title-wrapper {
+	display: flex;
+	gap: 8px;
+}
+.modal-title .title-1 {
+	font-weight: 600;
+	font-size: 16px;
+}
+
+.modal-title .title-2 {
+	font-weight: 400;
+	font-size: 14px;
+}
+
+.modal-body h3 {
+	line-height: 140%;
+	font-weight: 700;
+	font-size: 20px;
+	padding: 0 0 16px;
+	margin: 0;
+}
+.variant-2,
+.variant-3 {
+	margin-block: 16px;
+}
+
+.variant-2 {
+	padding: 8px 12px;
+	background-color: #edf3ff;
+}
+
+.variant-3 {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.variant-3 span {
+	font-weight: 700;
+	font-size: 14px;
+}
+.variant-3 button {
+	border-radius: 100px;
+	background-color: #ed7470;
+	border: none;
+}
+
+.variant-3 button:hover {
+	background-color: #f0a3a0;
+}
