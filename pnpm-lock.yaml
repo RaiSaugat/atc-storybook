@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@storybook/react':
+        specifier: ^9.1.2
+        version: 9.1.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(storybook@9.1.2(@testing-library/dom@10.4.1)(vite@7.1.2(@types/node@24.2.1)))(typescript@5.8.3)
       bootstrap:
         specifier: ^4.6.2
         version: 4.6.2(jquery@3.7.1)(popper.js@1.16.1)

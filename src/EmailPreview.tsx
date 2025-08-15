@@ -1,6 +1,7 @@
 import { Modal, Card, CardGroup, Button } from "react-bootstrap";
 import atcLogo from "./assets/atc-logo.svg";
 import closeIcon from "./assets/close-icon.svg";
+
 import "./EmailPreview.css";
 type EmailPreviewProps = {
 	title1: string;
@@ -113,4 +114,4 @@ const EmailPreview = ({
 	);
 };
 
-export default EmailPreview;
+export { EmailPreview };
