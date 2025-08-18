@@ -37,7 +37,7 @@ const EmailPreview = ({
 					</Modal.Title>
 				</Modal.Header>
 
-				<Modal.Body>
+				<Modal.Body  className="scrollbar-style">
 					<h3>{pageHeading}</h3>
 					<CardGroup
 						style={{
@@ -99,7 +99,7 @@ const EmailPreview = ({
 														);
 													}
 													return each;
-												}, [])}
+												})}
 										</section>
 									</Card.Body>
 								</Card>

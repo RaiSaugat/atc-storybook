@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 import { EmailPreview } from "./EmailPreview";
-import { data } from "./data";
+import { data, data2 } from "./data";
 // ← step 1: raw import
 import storySource from "./EmailPreview.tsx?raw";
 
@@ -36,5 +36,15 @@ export const EmailPreview1: Story = {
       "Understanding the ROI of Implementing Commercial Software for POM",
     data: data,
   },
-  // no extra render needed—Storybook will use `args`
+};
+
+export const EmailPreview2: Story = {
+  args: {
+    title1: "Email Preview Panel",
+    title2:
+      "These are previews only. No email will be sent from this screen.",
+    pageHeading:
+      "Understanding the ROI of Implementing Commercial Software for POM",
+    data: data2,
+  },
 };

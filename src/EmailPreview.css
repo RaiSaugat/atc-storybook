@@ -7,6 +7,7 @@
 }
 .modal-title .title-wrapper {
 	display: flex;
+	flex-direction: column;
 	gap: 8px;
 }
 .modal-title .title-1 {
@@ -17,6 +18,14 @@
 .modal-title .title-2 {
 	font-weight: 400;
 	font-size: 14px;
+}
+
+.scrollbar-style {
+	scrollbar-width: thin;
+	scrollbar-color: #ed7470 #fff;
+}
+.scrollbar-style::-webkit-scrollbar-button {
+	display: none; /* hides both top/bottom or left/right arrows */
 }
 
 .modal-body h3 {
